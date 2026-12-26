@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-25T12:20:03.831Z",
+ "updated": "2026-12-26T11:45:18.237Z",
  "diary": [
+  {
+   "t": "The Worst Christmas of My Life",
+   "y": 2012,
+   "r": 1,
+   "date": "2026-12-25",
+   "url": "https://letterboxd.com/edostratocaster/film/the-worst-christmas-of-my-life/",
+   "img": "https://a.ltrbxd.com/resized/film-poster/1/1/1/7/5/9/111759-the-worst-christmas-of-my-life-0-600-0-900-crop.jpg?v=cccabd53fd"
+  },
   {
    "t": "Dearest Relatives, Poisonous Relations",
    "y": 1992,
@@ -72,14 +80,6 @@
    "date": "2026-09-05",
    "url": "https://letterboxd.com/edostratocaster/film/spider-man-2/",
    "img": "https://a.ltrbxd.com/resized/sm/upload/pq/mi/kb/ck/7JtMVM58MnzxWeyubzLpXBiVnDC-0-600-0-900-crop.jpg?v=c5f2675b28"
-  },
-  {
-   "t": "Star Wars: Episode III – Revenge of the Sith",
-   "y": 2005,
-   "r": 5,
-   "date": "2026-08-30",
-   "url": "https://letterboxd.com/edostratocaster/film/star-wars-episode-iii-revenge-of-the-sith/",
-   "img": "https://a.ltrbxd.com/resized/film-poster/5/0/7/0/9/50709-star-wars-episode-iii-revenge-of-the-sith-0-600-0-900-crop.jpg?v=cdb8caab10"
   }
  ]
 }
