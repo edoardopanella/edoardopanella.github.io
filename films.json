@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-27T11:52:08.554Z",
+ "updated": "2026-12-28T14:28:32.453Z",
  "diary": [
+  {
+   "t": "Christmas Vacation 2000",
+   "y": 1999,
+   "r": 1.5,
+   "date": "2026-12-28",
+   "url": "https://letterboxd.com/edostratocaster/film/christmas-vacation-2000/",
+   "img": "https://a.ltrbxd.com/resized/film-poster/2/2/6/3/7/22637-christmas-vacation-2000-0-600-0-900-crop.jpg?v=4c7428e2fb"
+  },
   {
    "t": "The Worst Christmas of My Life",
    "y": 2012,
@@ -72,14 +80,6 @@
    "date": "2026-09-30",
    "url": "https://letterboxd.com/edostratocaster/film/naza/",
    "img": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
-  },
-  {
-   "t": "Spider-Man 2",
-   "y": 2004,
-   "r": 3.5,
-   "date": "2026-09-05",
-   "url": "https://letterboxd.com/edostratocaster/film/spider-man-2/",
-   "img": "https://a.ltrbxd.com/resized/sm/upload/pq/mi/kb/ck/7JtMVM58MnzxWeyubzLpXBiVnDC-0-600-0-900-crop.jpg?v=c5f2675b28"
   }
  ]
 }
