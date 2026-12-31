@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T12:55:06.243Z",
+ "updated": "2026-12-31T13:13:35.046Z",
  "diary": [
+  {
+   "t": "Once Upon a Time... in Hollywood",
+   "y": 2019,
+   "r": 4,
+   "date": "2026-12-30",
+   "url": "https://letterboxd.com/edostratocaster/film/once-upon-a-time-in-hollywood/",
+   "img": "https://a.ltrbxd.com/resized/film-poster/3/9/7/8/5/9/397859-once-upon-a-time-in-hollywood-0-600-0-900-crop.jpg?v=f3e8612854"
+  },
   {
    "t": "Christmas Vacation 2000",
    "y": 1999,
@@ -72,14 +80,6 @@
    "date": "2026-10-10",
    "url": "https://letterboxd.com/edostratocaster/film/married-to-the-mob/",
    "img": "https://a.ltrbxd.com/resized/film-poster/5/0/3/3/2/50332-married-to-the-mob-0-600-0-900-crop.jpg?v=c29b9f9808"
-  },
-  {
-   "t": "NAZA",
-   "y": 2026,
-   "r": 5,
-   "date": "2026-09-30",
-   "url": "https://letterboxd.com/edostratocaster/film/naza/",
-   "img": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
   }
  ]
 }
